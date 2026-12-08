@@ -225,3 +225,18 @@ To keep a bit of text or an image in a page without showing it, wrap it in a `{%
 ```
 
 > This hides the text from the published page only. It is still in the file, in your public repository, and in that repository's history. An HTML comment (`<!-- ... -->`) hides even less: it is sent to the browser, and anyone can read it with View Source.
+
+
+## Project Gallery
+
+### Truss Design & Member Forces
+![Truss Design](images/bridge-project-page-1.png)
+
+### Material & Strength Checks
+![Material Checks](images/bridge-project-page-2.png)
+
+### Self-Weight & Deflection
+![Deflection Analysis](images/bridge-project-page-3.png)
+
+### Final Bridge Design
+![Final Design](images/bridge-project-page-4.png)
