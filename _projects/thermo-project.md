@@ -14,10 +14,10 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 Thermodynamics portfolio project: determining what changes when an automotive A/C system switches refrigerants while the cooling service stays the same (6.5 kW, 5°C evaporator, 50°C condenser).
 
 
-![](/assets/images/thermo-portfolio-page-1.png)
+![](/portfolio/assets/images/thermo-portfolio-page-1.png)
 
 
-![](/assets/images/thermo-portfolio-page-2.png)
+![](/portfolio/assets/images/thermo-portfolio-page-2.png)
 
 
-![](/assets/images/thermo-portfolio-page-3.png)
+![](/portfolio/assets/images/thermo-portfolio-page-3.png)
